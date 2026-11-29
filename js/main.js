@@ -58,7 +58,6 @@ function setupGlobalEvents() {
   document.addEventListener('click', async (event) => {
     const actionEl = event.target.closest('[data-action]');
 
-    // Close any open reaction popovers when clicking outside
     if (!event.target.closest('.reaction-trigger-wrap')) {
       document.querySelectorAll('.reaction-popover.open').forEach((el) => {
         el.classList.remove('open');
