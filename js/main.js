@@ -129,6 +129,7 @@ function setupGlobalEvents() {
       return;
     }
 
+    //Story viewer, edit profile, and post detail modals
     if (action === 'view-story') {
       openStoryViewerModal(actionEl.dataset.storyId);
       return;
