@@ -54,7 +54,6 @@ async function copyShareLink(postId) {
 }
 
 function setupGlobalEvents() {
-  // Delegated Click Handler
   document.addEventListener('click', async (event) => {
     const actionEl = event.target.closest('[data-action]');
 
